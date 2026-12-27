@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "chessbot": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "HTTPS_PROXY": "http://inVAdHt:zUixTi9usPjj@51.241.199.44:30594"
+      }
+    }
+  }
+}
